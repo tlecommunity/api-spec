@@ -3,8 +3,5 @@ import { spec } from './src/spec';
 import 'swagger-ui/dist/swagger-ui.css';
 
 document.addEventListener('DOMContentLoaded', () => {
-  SwaggerUI({
-    dom_id: '#main',
-    spec,
-  });
+  SwaggerUI({ dom_id: '#main', spec });
 });
