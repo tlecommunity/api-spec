@@ -1,7 +1,3 @@
 # API Spec
 
-Open API specification for The Lacuna Expanse
-
-# License
-
-MIT
+This project has been moved to Codeberg at [tlecommunity/api-spec](https://codeberg.org/tlecommunity/api-spec).
